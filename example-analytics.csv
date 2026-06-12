@@ -1,0 +1,10 @@
+Invoice ID,Date,Branch,Product Line,Unit Price,Quantity,Total Payment,Payment Method,Customer Type,Status/Notes
+INV-001,2026-03-01,Cabang A,Electronic Accessories,50.00,2,100.00,E-wallet,Member,Normal
+INV-002,2026-03-01,Cabang B,Health & Beauty,20.00,5,100.00,Cash,Normal,Normal
+INV-003,NULL,Cabang C,Home & Lifestyle,15.00,3,45.00,Credit Card,Member,Data Kotor
+INV-004,2026-03-02,Cabang A,Electronic Accessories,50.00,1,50.00,E-wallet,Normal,Normal
+INV-005,2026-03-02,Cabang B,Sports & Travel,30.00,4,120.00,Cash,Member,Normal
+INV-006,2026-03-02,Cabang C,UNKNOWN,10.00,10,100.00,E-wallet,Normal,Data Kotor
+INV-007,2026-03-03,Cabang A,Fashion Accessories,25.00,2,50.00,Cash,Member,Normal
+INV-008,2026-03-03,Cabang B,Electronic Accessories,50.00,100,500.00,Credit Card,Normal,Anomali (Diskon 90%)
+INV-009,2026-03-03,Cabang C,Home & Lifestyle,15.00,1,15.00,Cash,Normal,Normal
